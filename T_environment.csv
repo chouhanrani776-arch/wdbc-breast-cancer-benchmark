@@ -1,0 +1,12 @@
+item,value
+Python,3.13.18
+scikit-learn,1.6.1
+XGBoost,3.4.1
+SHAP,0.54.1
+NumPy,2.4.6
+pandas,2.2.3
+Random seed,42
+Split,70/15/15 stratified (train/validation/test)
+Samples (train/val/test),398/85/86
+Tuning,"RandomizedSearchCV, n_iter=25, 5-fold stratified CV on TRAIN only, scoring=F1"
+Preprocessing,median imputer -> StandardScaler (fitted inside each CV fold) -> optional feature selection

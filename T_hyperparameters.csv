@@ -1,0 +1,9 @@
+model,cv_F1(train),best_params
+WDBC + Stacking-top3,,"{'members': ['LogReg', 'SVM_RBF', 'XGBoost']}"
+WDBC + SoftVoting-top3,,"{'members': ['LogReg', 'SVM_RBF', 'XGBoost']}"
+WDBC + SVM-RBF,0.961228769282539,"{'clf__C': '171.23375973163948', 'clf__gamma': '0.00016536937182824412', 'select': 'passthrough'}"
+WDBC + LogReg,0.9690157597383289,"{'clf__C': '1.1435780278433403', 'select': 'passthrough'}"
+WDBC + XGBoost,0.9553289104794545,"{'clf__colsample_bytree': '0.7200762468698007', 'clf__learning_rate': '0.015144860262751412', 'clf__max_depth': '7', 'clf__n_estimators': '463', 'clf__subsample': '0.6137554084460873', 'select': 'PCA(n_components=0.95, random_state=42)'}"
+WDBC + MLP,0.954046209218623,"{'clf__alpha': '1.8205657658407255e-05', 'clf__hidden_layer_sizes': '(128,)', 'clf__learning_rate_init': '0.00853618986286683', 'select': 'PCA(n_components=0.95, random_state=42)'}"
+WDBC + KNN,0.9534223591850711,"{'clf__metric': 'manhattan', 'clf__n_neighbors': '8', 'clf__weights': 'distance', 'select': 'PCA(n_components=0.95, random_state=42)'}"
+WDBC + RandomForest,0.9383004912617172,"{'clf__max_depth': '10', 'clf__min_samples_leaf': '1', 'clf__n_estimators': '390', 'select': 'PCA(n_components=0.95, random_state=42)'}"
